@@ -1,5 +1,6 @@
 package dev.dmayr.kmp_project
 
+import dev.dmayr.kmp_project.course.Platform
 import platform.UIKit.UIDevice
 
 class IOSPlatform : Platform {

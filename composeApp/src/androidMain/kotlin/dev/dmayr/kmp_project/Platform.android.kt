@@ -1,6 +1,7 @@
 package dev.dmayr.kmp_project
 
 import android.os.Build
+import dev.dmayr.kmp_project.course.Platform
 
 class AndroidPlatform : Platform {
     override val name: String = "Android ${Build.VERSION.SDK_INT}"
