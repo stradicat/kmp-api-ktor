@@ -1,4 +1,4 @@
-package dev.dmayr.kmp_project
+package dev.dmayr.kmp_project.course
 
 class Greeting {
     private val platform = getPlatform()
